@@ -1180,3 +1180,11 @@ Until persistent production storage is chosen, extend the existing workflow: loc
 - Browser status-bar URL on link hover left unchanged (normal browser behavior; sites should not hide it).
 - Verification: fallback now matches `data/site/contact.json` heading (“Get in Touch”). Owner approved publish.
 - Next work: P0-3 nav order / ECA visibility after deploy confirms.
+
+### 2026-12-01 — Nepal Document Intelligence & Web GIS project (not featured)
+
+- Added `data/projects/nepal-document-intelligence-webgis.json` from the NEP GIS portfolio transfer pack with **`featured: false`** so it appears in Projects / 2026 without joining the Featured carousel.
+- Added `public/images/nep-gis/` with temporary webp placeholders for the five screenshot slots and `CAPTURE_SHOTLIST.md` for Desktop capture. Demo MP4 omitted until captured.
+- Checks: JSON parses; `featured` is false; placeholder media files present. Local site render not run in this session.
+- Limitations: placeholders only — replace with real Desktop screenshots/video; no claim of live public hosting.
+- Next work: capture media per shot list; optionally promote to featured later via admin Home featured controls or by setting `featured: true`.
