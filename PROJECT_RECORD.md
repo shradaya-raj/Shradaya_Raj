@@ -1188,3 +1188,11 @@ Until persistent production storage is chosen, extend the existing workflow: loc
 - Checks: JSON parses; `featured` is false; placeholder media files present. Local site render not run in this session.
 - Limitations: placeholders only — replace with real Desktop screenshots/video; no claim of live public hosting.
 - Next work: capture media per shot list; optionally promote to featured later via admin Home featured controls or by setting `featured: true`.
+
+### 2026-12-01 — NEP GIS real media + sample PDF
+
+- Replaced empty dark-grid placeholders under `public/images/nep-gis/` with UI screenshots generated from a runnable sample Yearbook PDF (`sample-nso-yearbook-table.pdf`): Upload registry, Review sheet+PDF, PDF highlight, Map choropleth, Inspect municipality.
+- Wired the sample PDF into project attachments; cleaned visitor-facing “Place media under…” instruction from `fullText`. Kept `featured: false`.
+- Checks: webp files ~29–45 KB (not ~5 KB blanks); PDF present; JSON parses. Local page verification follows before merge.
+- Limitations: visuals are schematic operator-UI composites for portfolio clarity, not captures from the Desktop Leaflet runtime. Replace with Desktop shot-list media when available.
+- Next work: optional Desktop capture swap; demo mp4 still pending.
